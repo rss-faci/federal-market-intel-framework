@@ -1,6 +1,8 @@
 # Federal Market Intelligence Framework
 
-A three-layer framework for reading the federal market from public data. Each layer answers a different question. Read together, they show where a company fits, who it competes with, and when to move.
+The foundational approach I apply across my federal work: market research, solicitation pipelines, lead identification, budget analysis, and growth strategy. I set it up early in my defense work to keep a pulse on companies and competitive intelligence, and I have adapted it over time.
+
+It reads the federal market through three layers of public data. Each layer answers a different question. Read together, they show where a company fits, who it competes with, and when to move.
 
 | Layer | Question | Main sources |
 |---|---|---|
@@ -90,6 +92,10 @@ Then follow the money through Congress. Authorization (NDAA) and appropriations 
 - Public data only. Every finding links back to its official source.
 - Report what the data shows. Where sources disagree, say so.
 - A finding is useful only if someone can act on it this quarter.
+
+## About
+
+Built and maintained by [Ross Facione](https://github.com/rss-faci). [LinkedIn](https://www.linkedin.com/in/rossfacione/)
 
 ## License
 
